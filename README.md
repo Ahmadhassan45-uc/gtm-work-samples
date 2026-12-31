@@ -11,7 +11,7 @@ Real workflows from my outbound work, shown with sample data. No client names, n
 
 [![Clay table layout with sample companies](clay-lead-table/table.png)](clay-lead-table)
 
-15,000+ companies matched. 12 were worth contacting. The test used 307 credits, about $22. **[See how it works →](clay-lead-table)**
+Cheap checks on 200 companies, full AI research on 50, 12 qualified leads. The test used 307 credits, about $22. **[See how it works →](clay-lead-table)**
 
 ## Clips
 
