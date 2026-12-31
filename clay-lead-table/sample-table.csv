@@ -1,0 +1,9 @@
+company,domain,size,website_active,location_status,qualified,disqualified_reason,decision_maker_title,contact_found,email_type,phone_found,booking_software,niche
+Sample Spa 01,spa01.example,11-50,true,singleLocation,true,,CEO & Founder,true,personal,true,Generic/Other,niche3
+Sample Salon 02,salon02.example,2-10,true,singleLocation,true,,Owner,true,personal,true,None,niche3
+Sample Salon 03,salon03.example,11-50,true,multipleLocations,false,multipleLocations,President,true,generic,true,Vagaro,niche1
+Sample Massage 04,massage04.example,2-10,true,singleLocation,true,,Co-Founder,true,personal,true,Square,niche2
+Sample Nails 05,nails05.example,2-10,false,unknown,false,unknownLocationCount,,false,none,false,None,niche3
+Sample Spa 06,spa06.example,11-50,true,singleLocation,true,,Managing Director,true,personal,true,Mindbody,niche3
+Sample Salon 07,salon07.example,11-50,true,unknown,false,unknownLocationCount,Director,true,generic,true,Generic/Other,niche3
+Sample Wellness 08,wellness08.example,11-50,true,singleLocation,true,,Founder & CEO,true,personal,true,Vagaro,niche1
